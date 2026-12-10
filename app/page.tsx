@@ -22,7 +22,7 @@ const modules = [
       "Registro e acompanhamento dos atendimentos realizados com mulheres em situação de violência. O módulo concentra as informações da ficha de atendimento, histórico do acompanhamento, encaminhamentos realizados e dados necessários para o monitoramento dos casos pela equipe.",
     actions: [
       {
-        label: "Registrar ficha de atendimento",
+        label: "Acesso ao sistema de enfrentamento à violência",
         href: "https://siurb.rio/portal/apps/experiencebuilder/experience/?id=d180f62b2a7c4cdf8ba6795ed6b6dc46",
       },
       {
@@ -38,7 +38,7 @@ const modules = [
       "Registro das oficinas, palestras, ações, mobilizações e demais atividades realizadas pela SPM-Rio. O módulo permite organizar informações como data, local, público participante, equipe responsável e quantidade de pessoas alcançadas, facilitando o acompanhamento das ações desenvolvidas.",
     actions: [
       {
-        label: "Registrar atividade",
+        label: "Acesso ao sistema de atividades",
         href: "https://siurb.rio/portal/apps/experiencebuilder/experience/?id=21a9f5ff89d14d63a14a1e2fa54ba827",
       },
     ],
