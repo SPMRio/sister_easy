@@ -39,7 +39,7 @@ const modules = [
     actions: [
       {
         label: "Registrar atividade",
-        disabled: true,
+        href: "https://siurb.rio/portal/apps/experiencebuilder/experience/?id=21a9f5ff89d14d63a14a1e2fa54ba827",
       },
     ],
   },
